@@ -10,7 +10,7 @@ import {
 export const personalInfo = {
   name: 'Vishnu Dixit',
   title: 'Generative AI Engineer',
-  email: 'v1shnud.cpp@gmail.com',
+  email: 'vishnudixit7@gmail.com',
   phone: '+91-7452914181',
   location: 'Pune, India',
   bio: `I'm a Generative AI Engineer passionate about building intelligent systems that solve real-world problems. Currently at Siemens, I architect multi-agent AI workflows and enterprise-grade RAG systems that drive automation and innovation.`,
