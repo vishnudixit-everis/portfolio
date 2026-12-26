@@ -2,7 +2,7 @@
 
 A world-class personal portfolio website built with Next.js 15, TypeScript, Tailwind CSS, and Framer Motion. Features modern glassmorphism design, smooth animations, and professional aesthetics comparable to portfolios of engineers at top AI companies.
 
-![Portfolio Preview](./public/og-image.png)
+**Local preview:** Follow the Getting Started instructions below. The configured domain is not currently verified as a live deployment.
 
 ## ✨ Features
 
@@ -80,7 +80,7 @@ vishnu-portfolio/
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/its-dikshit/portfolio.git
+   git clone https://github.com/vishnudixit-everis/portfolio.git
    cd portfolio
    ```
 
